@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid span</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns:  auto auto auto;
+            gap: 5px;
+            background-color: aqua;
+        }
+        .container div {
+            background-color: grey;
+        }
+        .itm1 {
+            grid-column-start: 1/7;
+            grid-column-end: 1/7;
+        }
+        .itm2 {
+            grid-row: 1/7;
+        }
+        .itm3 {
+            grid-column-start: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="itm1">1</div>
+        <div class="itm2">1</div>
+        <div class="itm3">1</div>
+        <div>1</div>
+        <div>1</div>
+        <div>1</div>
+        <div>1</div>
+        <div>1</div>
+        <div>1</div>
+    </div>
+</body>
+</html>
